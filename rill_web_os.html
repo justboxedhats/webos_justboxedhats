@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  
+  <head>  
+    <link href="style.css" type="text/css" rel="stylesheet">
+  </head>
+
+  <body style="background-image:url(./art1.3.png);background-size: cover;">
+
+  <!-- top bar -->
+    <div id="taskbar" style="display: flex; justify-content: space-between;
+     border-radius: 24%;">
+      <p>Cat: [****---] </p>
+      <p id="rendered_time">
+        Time
+      </p>
+    </div> 
+
+    <!-- welcome window-->
+    <div class="window" id="welcome" ">
+      <!-- header -->
+      <div id="welcomeheader" style="display: flex; 
+       justify-content: space-between; flex-direction: row-reverse;"> 
+      <h2 style="margin-top:0%; padding-right: 5%;"> Welcome </h2>
+      <p style="cursor: pointer; " id="welcomeclose" > X </p>
+    </div>
+      <h1>Welcome to Rill OS</h1>
+      <h5 style="text-align: center;">(beta) v 1.0.0</h5>    
+  
+    </div>
+    <p style="cursor: pointer"; id="welcomeopen"> ?</p>
+
+    <!-- App  -->
+    <div  id="desktopApps" style="padding-top: 64px; padding-left: 16px;">
+      <p>
+        app name here 
+      </p>
+    </div>>
+    
+    <script src="script.js"></script>
+  </body>
+
+</html>
